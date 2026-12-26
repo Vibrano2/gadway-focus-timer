@@ -1,0 +1,51 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Gadway Focus Timer by Gadway Tech</title>
+    <meta name="description" content="60-second circular countdown timer. Built by Gadway Tech." />
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Gadway Focus Timer</h1>
+
+      <!-- Create the circle -->
+      <div id="conic" class="bg-conic">
+        <p id="timer">00:00</p>
+
+        <!-- Create the inner cirlce and line -->
+        <div class="inner-circle"></div>
+        <!-- Create the hand/marker -->
+        <div class="hand"><span class="hand-dot"></span></div>
+      </div>
+
+      <div class="controls">
+        <button
+          id="reset"
+          class="control-btn"
+        >
+          <i class="fas fa-refresh"></i>
+        </button>
+
+        <button
+          id="play"
+          class="control-btn"
+        >
+          <i class="fas fa-play"></i>
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  
+    <a href="https://github.com/Vibrano2" target="_blank" rel="noopener noreferrer" style="position:fixed;right:12px;bottom:12px;z-index:9999;background:rgba(0,0,0,.65);color:#fff;font:12px/1.4 system-ui,sans-serif;padding:6px 10px;border-radius:999px;text-decoration:none">Gadway Focus Timer by Gadway Tech</a>
+  </body>
+</html>
